@@ -1,0 +1,1 @@
+KoGrid is very configurable. You can pass the following objects/values into KoGrid to toggle the behavior that you desire!
