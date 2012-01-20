@@ -9,4 +9,4 @@ Check these out:
 * [Defining Columns](https://github.com/ericmbarnard/KoGrid/wiki/Defining-Columns)
 
 #### Need something more hands-on? ####
-Check out the [Examples]
+Check out the [Examples](https://github.com/ericmbarnard/KoGrid/wiki/Examples)
