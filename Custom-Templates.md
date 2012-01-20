@@ -1,0 +1,36 @@
+If defining columns just isn't giving you the level flexibility you need, then it's probably time you override one of the default templates that KoGrid uses to render rows and headers.
+
+KoGrid leverages the template engine that Knockout has been configured to use (usually its own native engine if you are unsure what I am talking about).
+
+The best place to start is to simply override the default cell template that KoGrid uses when it renders rows.
+
+In order to get started writing your own cell template, you need to know what data is being passed to your cell template: 
+
+```javascript
+$data : {
+    entity : ko.observable(), // this is the original item from your observableArray
+    cells: [], // an array of cells in order of your columns
+    cellMap: {}, // a map of cells by the column's 'field' name
+    rowIndex: number, // the number of the row in the grid 
+    selected: ko.observable() // boolean indicating if the grid row is selected
+}
+```
+Each cell in the `$data.cells` or `$data.cellMap` has the following properties:
+
+```javascript
+cell : {
+    data: ko.observable(), // an observable that holds the value of your object's bound property
+    column: // the actual kg.Column class that your cell is bound to
+    row: // the actual kg.Row class that your cell belongs to
+}
+```
+
+An often needed cell template is one that allows editing values in place in the grid: 
+
+```html
+<script type="text/html" id="editingCellTemplate">
+    <div>
+        <input type="text" data-bind="value: $data.entity().firstName"/>
+    </div>
+</script>
+```
