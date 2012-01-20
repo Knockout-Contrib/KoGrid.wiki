@@ -29,8 +29,16 @@ An often needed cell template is one that allows editing values in place in the 
 
 ```html
 <script type="text/html" id="editingCellTemplate">
-    <div>
+    <div data-bind="kgCell: { value: 'firstName' }>
         <input type="text" data-bind="value: $data.entity().firstName"/>
     </div>
 </script>
+```
+
+Ok great, but what about the `kgCell: { value: 'firstName' }` binding? This binding will ensure that your cell is aligned correctly in the row and that it is formatted like the other cells (margin, padding, width, etc...) 
+
+Once you have defined the custom cell template, you can add it to your `colDefs` like so:
+
+```html
+colDefs: [{ field: 'firstName', displayName: 'First Name', cellTemplate: 'editingCellTemplate' }]
 ```
