@@ -1,12 +1,17 @@
 #Welcome to KoGrid!#
 
-__Beginner?__ Try the [Getting Started](https://github.com/ericmbarnard/KoGrid/wiki/Getting-Started) Page
+#### Beginner? #### 
+Try the [Getting Started](https://github.com/ericmbarnard/KoGrid/wiki/Getting-Started) Page
 
+***
 #### Looking for more? #### 
 Check these out:
 
 * [Configuration](https://github.com/ericmbarnard/KoGrid/wiki/Configuration)
 * [Defining Columns](https://github.com/ericmbarnard/KoGrid/wiki/Defining-Columns)
 
+***
 #### Need something more hands-on? ####
 Check out the [Examples](https://github.com/ericmbarnard/KoGrid/wiki/Examples)
+
+***
