@@ -1,6 +1,6 @@
-In KoGrid, you can define what columns your grid will display using the `colDefs` configuration option.
+In KoGrid, you can define what columns your grid will display using the `columnDefs` configuration option.
 
-A `colDef` (short for ColumnDefinition) includes the following properties:
+A `columnDef` (short for ColumnDefinition) includes the following properties:
 
 * `field` (required): The property that the column should bind to
 * `displayName` (optional) : The name that the column header will display (defaults to `field` if not provided)
@@ -10,7 +10,7 @@ A `colDef` (short for ColumnDefinition) includes the following properties:
 An example of defining the columns of a grid looks like:
 ```html
 <div data-bind="koGrid: { data: myDataSource, 
-                          colDefs: [{ field: 'firstName', displayName: 'First Name', width: 90 },
-                                    { field: 'lastName', displayName: 'Last Name', width: 80 } ]">
+                          columnDefs: [{ field: 'firstName', displayName: 'First Name', width: 90 },
+                                       { field: 'lastName', displayName: 'Last Name', width: 80 } ]">
 </div>
 ```
