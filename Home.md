@@ -1,10 +1,10 @@
 #Welcome to KoGrid!#
 
-#### Beginner? #### 
+#### Beginner? ####
 Try the [Getting Started](https://github.com/ericmbarnard/KoGrid/wiki/Getting-Started) Page
 
 ***
-#### Looking for more? #### 
+#### Looking for more? ####
 Check these out:
 
 * [Configuration](https://github.com/ericmbarnard/KoGrid/wiki/Configuration)
