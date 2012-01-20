@@ -4,8 +4,9 @@ __Beginner?__ Try the [Getting Started](https://github.com/ericmbarnard/KoGrid/w
 
 #### Looking for more? #### 
 Check these out:
-* Configuration
-* Defining Columns
+
+* [Configuration](https://github.com/ericmbarnard/KoGrid/wiki/Configuration)
+* [Defining Columns](https://github.com/ericmbarnard/KoGrid/wiki/Defining-Columns)
 
 #### Need something more hands-on? ####
 Check out the [Examples]
