@@ -1,1 +1,1 @@
-[Simple Example](http://ericmbarnard.github.com/KoGrid/examples/SimpleExample.html)
+* [Simple Example](http://ericmbarnard.github.com/KoGrid/examples/SimpleExample.html) : Shows the absolute bare-minimum needed to get up and running
