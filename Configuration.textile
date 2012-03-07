@@ -10,6 +10,7 @@ KoGrid is very configurable. You can pass the following objects/values into KoGr
 | headerTemplate | @'kgHeaderRowTemplate'@ | Header Template to use |
 | headerCellTemplate | @'kgHeaderCellTemplate'@ | Header Cell Template to use |
 | footerTemplate | @'kgFooterTemplate'@ | Footer Template to use |
+| footerVisible | @ko.observable(true)@ | Toggles whether the Footer appears or hides (it will keep a small amount of chrome) |
 | autogenerateColumns | true | Autogenerates the grid columns using a `for in` statement of your data's first array item |
 | data | null | The observableArray to bind the grid to |
 | columnDefs | @[]@ | Column definitions to use if not autogenerating columns |
