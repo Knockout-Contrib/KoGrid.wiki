@@ -13,6 +13,7 @@ An example of defining the columns of a grid looks like:
 ```html
 <div data-bind="koGrid: { data: myDataSource, 
                           columnDefs: [{ field: 'firstName', displayName: 'First Name', width: 90 },
-                                       { field: 'lastName', displayName: 'Last Name', width: 80 } ]">
+                                       { field: 'lastName', displayName: 'Last Name', width: 80 },
+                                       { field: 'age', cellClass: 'ageCell', headerClass: 'ageHeader' ]">
 </div>
 ```
