@@ -43,7 +43,7 @@ Ok great, but what about the `kgCell: { value: 'firstName' }` binding? This bind
 
 As of 1.0, cell templates also get 3 shortcut identifiers you can use to make your templates re-usable and easier to understand:
 
-* `$cell` --> translates into "{ value: '<your column's bound property>' }"
+* `$cell` --> translates into `{ value: '<your column's bound property>' }`
 * `$cellValue` --> translates into `$data.<your column's bound property>`
 * `$cellClass` --> translates into the `cellClass` that you have defined in your columnDef for this column
 
