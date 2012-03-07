@@ -6,6 +6,8 @@ A `columnDef` (short for ColumnDefinition) includes the following properties:
 * `displayName` (optional) : The name that the column header will display (defaults to `field` if not provided)
 * `width` (optional) : The width (px) that you would like the column to display (outerWidth of the column)
 * `cellTemplate` (optional) : The id of the `<script type="text/html">` tag that contains the cell template you want this column to use
+* `cellClass` (optional) : The css class you would like to be applied to all data cells in that column
+* `headerClass` (optional) : The css class you would like to be applied to the header in that column
 
 An example of defining the columns of a grid looks like:
 ```html
