@@ -28,7 +28,7 @@ KoGrid is very configurable. You can pass the following objects/values into KoGr
 | useExternalSorting | false | Toggles whether sorting is handled inside grid or by external code (such as server side sorting) |
 | filterInfo | @ko.observable()@ | Observable that is kept in sync with filtering input from user (to be used with external filtering) |
 | sortInfo | @ko.observable()@ | Observable that is kept in sync with sorting input from user (to be used with external sorting) |
-| filterWildcard | @"*"@ or @"%"@ | Indicates which character the column filters should use as a wildcard
+| filterWildcard | @"*"@ or @"%"@ | Indicates which character the column filters should use as a wildcard |
 
 h2. Example @data-bind@ with multiple configuration options
 <pre><code>
