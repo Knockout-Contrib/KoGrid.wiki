@@ -1,4 +1,3 @@
-#This is a Collection of Custom Cell Templates that you can re-use with KoGrid#
 ####If you have your own custom templates, please add to this!####
 ***
 ###Basic Editable Cell Template###
