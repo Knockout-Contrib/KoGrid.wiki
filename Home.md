@@ -9,8 +9,8 @@ Check these out:
 
 * [Configuration](https://github.com/ericmbarnard/KoGrid/wiki/Configuration)
 * [Defining Columns](https://github.com/ericmbarnard/KoGrid/wiki/Defining-Columns)
-* [Custom Templates](https://github.com/ericmbarnard/KoGrid/wiki/Custom-Templates)
-* [Sorting and Filtering](https://github.com/ericmbarnard/KoGrid/wiki/Column-Sorting-and-Filtering)
+* [Custom Cell and Row Templates](https://github.com/ericmbarnard/KoGrid/wiki/Custom-Templates)
+* [Column Sorting and Filtering](https://github.com/ericmbarnard/KoGrid/wiki/Column-Sorting-and-Filtering)
 
 ***
 #### Need something more hands-on? ####
