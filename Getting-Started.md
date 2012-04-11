@@ -20,6 +20,7 @@ var vm = {
 ```
 
 3. Call applyBindings like you already do
+
 ```javascript
 ko.applyBindings(vm);
 ```
