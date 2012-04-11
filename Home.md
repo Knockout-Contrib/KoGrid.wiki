@@ -10,6 +10,7 @@ Check these out:
 * [Configuration](https://github.com/ericmbarnard/KoGrid/wiki/Configuration)
 * [Defining Columns](https://github.com/ericmbarnard/KoGrid/wiki/Defining-Columns)
 * [Custom Templates](https://github.com/ericmbarnard/KoGrid/wiki/Custom-Templates)
+* [Sorting and Filtering](https://github.com/ericmbarnard/KoGrid/wiki/Custom-Templates)
 
 ***
 #### Need something more hands-on? ####
