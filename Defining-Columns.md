@@ -10,6 +10,7 @@ A `columnDef` (short for ColumnDefinition) includes the following properties:
 * `headerClass` (optional) : The css class you would like to be applied to the header in that column
 
 An example of defining the columns of a grid looks like:
+
 ```html
 <div data-bind="koGrid: { data: myDataSource, 
                           columnDefs: [{ field: 'firstName', displayName: 'First Name', width: 90 },
