@@ -22,5 +22,5 @@ Author: [Eric M Barnard](https://github.com/ericmbarnard)
     </div>
 </script>
 ```
-Author: [Eric M Barnard](https://github.com/danroot)
+Author: [Daniel Root](https://github.com/danroot)
 ***
