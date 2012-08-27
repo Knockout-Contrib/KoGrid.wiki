@@ -18,3 +18,5 @@ Check these out:
 Check out the [Examples](https://github.com/ericmbarnard/KoGrid/wiki/Examples)
 
 ***
+#### Interested in Contributing or Building KoGrid yourself? ####
+Check out [Contributing to KoGrid](https://github.com/ericmbarnard/KoGrid/wiki/Contributing-to-KoGrid)
