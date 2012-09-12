@@ -33,7 +33,7 @@ KoGrid is very configurable. You can pass the following objects/values into KoGr
 h2. Example @data-bind@ with multiple configuration options
 <pre><code>
 <div data-bind="koGrid: { data: myObsArray,
-                           isMultSelect: false,
+                           isMultiSelect: false,
                            selectedItem: mySelectedObj,
                            columnDefs: [ { field: 'firstName', displayName: 'First Name' }]"></div>
 </code>
