@@ -33,7 +33,7 @@ An often needed cell template is one that allows editing values in place in the 
 
 ```html
 <script type="text/html" id="editingCellTemplate">
-    <div data-bind="kgCell: { value: 'firstName' }>
+    <div data-bind="kgCell: { value: 'firstName' }">
         <input type="text" data-bind="value: $data.entity().firstName"/>
     </div>
 </script>
