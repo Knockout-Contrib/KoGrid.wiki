@@ -51,7 +51,7 @@ This means the template above could be re-written like:
 
 ```html
 <script type="text/html" id="editingCellTemplate">
-    <div data-bind="kgCell: $cell" class="$cellClass">
+    <div data-bind="kgCell: $cell, attr: { class: '$cellClass' }">
         <input type="text" data-bind="value: $cellValue"/>
     </div>
 </script>
