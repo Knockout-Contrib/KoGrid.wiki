@@ -8,6 +8,7 @@ A `columnDef` (short for ColumnDefinition) includes the following properties:
 * `cellTemplate` (optional) : The id of the `<script type="text/html">` tag that contains the cell template you want this column to use
 * `cellClass` (optional) : The css class you would like to be applied to all data cells in that column
 * `headerClass` (optional) : The css class you would like to be applied to the header in that column
+* `headerCellTemplate` (optional) : The element ID of the template you want to use for the column's header
 
 An example of defining the columns of a grid looks like:
 
