@@ -4,11 +4,18 @@ A `columnDef` (short for ColumnDefinition) includes the following properties:
 
 * `field` (required): The property that the column should bind to
 * `displayName` (optional) : The name that the column header will display (defaults to `field` if not provided)
-* `width` (optional) : The width (px) that you would like the column to display (outerWidth of the column)
 * `cellTemplate` (optional) : The id of the `<script type="text/html">` tag that contains the cell template you want this column to use
 * `cellClass` (optional) : The css class you would like to be applied to all data cells in that column
+* `cellFilter` (optional) : Function that takes the value of your data as the first argument and returns transformed data to display
+* `aggLabelFilter` (optional) : Same as the cellFilter but can be defined separately for aggregate row labels.
 * `headerClass` (optional) : The css class you would like to be applied to the header in that column
 * `headerCellTemplate` (optional) : The element ID of the template you want to use for the column's header
+* `sortable` (optional) : Defines whether or not the column is sort-able
+* `resizable` (optional) : Defines whether or not the column is resize-able
+* `sortFn` (optional) : Sorting algorithm for the column in case you prefer a fancy sort.
+* `headerCellTemplate` (optional): Template for the header cell.
+* `visible` (optional) : Initial visible state of the column, defaults to true.
+* `width` (optional) : The width (px) that you would like the column to display (outerWidth of the column)
 
 An example of defining the columns of a grid looks like:
 
