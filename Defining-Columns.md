@@ -18,6 +18,7 @@ A `columnDef` (short for ColumnDefinition) includes the following properties:
 * `width` (optional) : The width (px) that you would like the column to display (outerWidth of the column)
 * `minWidth` (optional) : Minimum column width when resizing (default 50px)
 * `maxWidth` (optional) : MAximum column width when resizing (default 9000px)
+
 An example of defining the columns of a grid looks like:
 
 ```html
