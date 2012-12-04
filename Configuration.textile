@@ -1,39 +1,60 @@
 KoGrid is very configurable. You can pass the following objects/values into KoGrid to toggle the behavior that you desire!
 
-| *Option* | *Default* | *Description* |
-| rowHeight | 30 | The height of each row in the grid (px) |
-| columnWidth | 100 | The default width of each column in the grid |
-| headerRowHeight | 30 | The height of the header |
-| footerRowHeight | 45 | The height of the footer |
-| filterRowHeight | 30 | The height of the filters (when showing) |
-| rowTemplate | @'kgRowTemplate'@ | Row template to use for rendered rows (overrideable with your own custom template |
-| headerTemplate | @'kgHeaderRowTemplate'@ | Header Template to use |
-| headerCellTemplate | @'kgHeaderCellTemplate'@ | Header Cell Template to use |
-| footerTemplate | @'kgFooterTemplate'@ | Footer Template to use |
-| footerVisible | @ko.observable(true)@ | Toggles whether the Footer appears or hides (it will keep a small amount of chrome) |
-| autogenerateColumns | true | Autogenerates the grid columns using a `for in` statement of your data's first array item |
-| data | null | The observableArray to bind the grid to |
-| columnDefs | @[]@ | Column definitions to use if not autogenerating columns |
-| enablePaging | false | Enables a paging control in the footer of the grid |
-| pageSizes | @[250, 500, 1000]@ | If paging enabled, these are the page size choices the user is shown |
-| pageSize | @ko.observable(250)@ | If paging enabled, this is the page size the user has selected |
-| totalServerItems | @ko.observable(null)@ | If paging enabled, the total items on the server to page through |
-| currentPage | @ko.observable(1)@ | If paging enabled, the current page the user is on |
-| isMultiSelect | true | Toggles whether the grid allows multi-row selection or single-row selection |
-| selectedItem | @ko.observable()@ | If not multi-select, the item currently selected in the grid (null if nothing selected) |
-| selectedItems | @ko.observableArray([])@ | If multi-select, the items currently selected in the grid |
-| displaySelectionCheckbox | true | Shows checkboxes on left-side of each grid row to indicated selected item(s) |
-| displayRowIndex | true | Shows the row index on left side of each grid row |
-| useExternalFiltering | false | Toggles whether filtering is handled inside grid or by external code (such as server side filtering) |
-| useExternalSorting | false | Toggles whether sorting is handled inside grid or by external code (such as server side sorting) |
-| filterInfo | @ko.observable()@ | Observable that is kept in sync with filtering input from user (to be used with external filtering) |
-| sortInfo | @ko.observable()@ | Observable that is kept in sync with sorting input from user (to be used with external sorting) |
-| filterWildcard | @"*"@ | Either: @"*"@ or @"%"@ Indicates which character the column filters should use as a wildcard |
+```javascript
+defaults = {
+    //Default sizes:
+    rowHeight: 30,
+    columnWidth: 100,
+    headerRowHeight: 32,
+    footerRowHeight: 55,
+    footerVisible: true, // showing the footer is enabled by default
+    canSelectRows: true, // enable selections
+    data: ko.observableArray([]), // the data you want to display
+    watchDataItems = false, // DANGER: setting this to true will aloow the grid to update individual elements as they change. In large datasets this adversely affects performance. It is disabled by default.
+    columnDefs: undefined, // defitions of columns as an array [], if not defines columns are auto-generated.
+    selectedItems: ko.observableArray([]), // array, if multi turned off will have only one item in array
+    displaySelectionCheckbox: true, //toggles whether row selection check boxes appear
+    selectWithCheckboxOnly: false, // set to true if you only want to be able to select with the checkbox
+    useExternalSorting: false,
+    sortInfo: undefined, // similar to filterInfo
+    multiSelect: ko.observable(true), // set this to false if you only want one item selected at a time
+    tabIndex: -1, // set the tab index of the grid. 
+    disableTextSelection: false, // disables text selection in the grid.
+    enableColumnResize: true, // enable or disable resizing of columns
+    maintainColumnRatios: undefined, // defaults to true when using *'s or undefined widths. can be ovverriden by setting to false.
+    enableSorting: ko.observable(true),
+    beforeSelectionChange: function (rowItem) { return true; }, // callback if you want to inspect something before selection, return false if you want to cancel the selection. return true otherwise.
+    afterSelectionChange: function () {} // callback if you want to validate something after selection.
+    rowTemplate: undefined, // Define a row Template to customize output
+    headerRowTemplate: undefined // define a header row template for further customization.
+    plugins: [] // array of plugin functions to register.ke
+    keepLastSelected: true // prevent unselections when multi is disabled.
+    jqueryUITheme: false, // enable the jqueryUIThemes
+    jqueryUIDraggable: false, // Enables non-HTML5 compliant drag and drop using the jquery UI reaggable/droppable plugin. requires jqueryUI to work if enabled.
+    groups: [], // initial fields to group data by. array of strings. field names, not displayName.
+    showGroupPanel: false, // whether or not to display the dropzone for grouping columns on the fly
+    enableRowReordering: false // enable row reordering.
+    showColumnMenu: true, // enables display of the menu to choose which columns to display.
+    showFilter: true, // enables display of the filterbox in the column menu.
+    filterOptions: {
+        filterText: ko.observable(""), // the actual filter text so you can use external filtering while using the builting search box.
+        useExternalFilter: false, // bypass internal filtering for instance, server side-searching/paging
+    },
+    //Paging 
+    enablePaging: false, // enables the paging feature
+   pagingOptions: {
+                pageSizes: ko.observableArray([250, 500, 1000]), //page Sizes
+                pageSize: ko.observable(250), //Size of Paging data
+                totalServerItems: ko.observable(0), //how many items are on the server (for paging)
+                currentPage: ko.observable(1), //what page they are currently on
+   },
+}
+```
 
 h2. Example @data-bind@ with multiple configuration options
 <pre><code>
 <div data-bind="koGrid: { data: myObsArray,
-                           isMultiSelect: false,
+                           multiSelect: false,
                            selectedItem: mySelectedObj,
                            columnDefs: [ { field: 'firstName', displayName: 'First Name' }]"></div>
 </code>
