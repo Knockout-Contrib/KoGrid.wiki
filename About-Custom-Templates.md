@@ -15,7 +15,7 @@ $data : {
     $parent: {{ko binding context}} // The row entity.
     $parent.entity: //your data model 
     selected: ko.observable() // boolean indicating if the grid row is selected
-    $userViewModel: // accessor to your viewmodel that you used to instantiate the grid.
+    $userViewModel: {{ko binding context}}// accessor to your viewmodel that you used to instantiate the grid.
 }
 ```
 An often needed cell template is one that allows editing values in place in the grid: 
