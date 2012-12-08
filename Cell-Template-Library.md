@@ -9,7 +9,7 @@
 ***
 ###Editable Only When Selected Template###
 ```html
-<input type="text" data-bind="attr:{ readonly : $parent.selected },value: $parent.entity[$data.field]"/>
+<input type="text" data-bind="attr:{ readonly : !$parent.selected() },value: $parent.entity[$data.field]"/>
 ```
 ***
 ###Change cell color based on other property###
