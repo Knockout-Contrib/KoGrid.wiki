@@ -31,7 +31,7 @@ An often needed cell template is one that allows editing values in place in the 
 
 Notes:
 
-* Notice how we did not use the getProperty convenience method? That is because tat method only returns the value , processed through the cellFortmatter option, and not the observable property. If you need the observable property for two-way data binding you need to access your data-model directly through this method: $parent.entity['editableField']. 
+* Notice how we did not use the getProperty convenience method? That is because getProperty only returns the value, processed through the cellFortmatter option, and not the observable property. If you need the observable property for two-way data binding you need to access your data-model directly through this syntax: $parent.entity['editableField']. 
 * "attr: { 'class': 'colt' + $index()}" is recommended for proper text alignment in the cell but is not required.
 
 Ok great, but what about the `kgCellText class? This kgCellText class will ensure that your cell text is aligned correctly and that it is formatted like the other cells (margin, padding, width, etc...) 
