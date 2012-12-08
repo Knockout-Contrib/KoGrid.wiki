@@ -3,24 +3,17 @@
 ###Basic Editable Cell Template###
 
 ```html
-<script type="text/html" id="editCellTmpl">
-    <div data-bind="kgCell: $cell" >
-        <input type="text" data-bind="value: $cellValue" style="width: 80px"/>
-    </div>
-</script>
+<input type="text" data-bind="value: $parent.entity[$data.field]" style="width: 80px"/>
 ```
-Author: [Eric M Barnard](https://github.com/ericmbarnard)
+
 ***
 ###Editable Only When Selected Template###
 ```html
-<script type="text/html" id="editableCellTemplate">
-    <div data-bind="if: selected, kgCell: $cell" class="$cellClass">
-        <input type="text" data-bind="value: $cellValue"/>
-    </div>
-     <div data-bind="ifnot: selected, kgCell: $cell" class="$cellClass">
-        <span data-bind="text: $cellValue"></span>
-    </div>
-</script>
+<input type="text" data-bind="attr:{ readonly : $parent.selected },value: $parent.entity[$data.field]"/>
 ```
-Author: [Daniel Root](https://github.com/danroot)
+***
+###Change row color based on other property###
+```html
+<div type="text" data-bind="style:{ 'background-color' : $parent.entity['hasError'] ? 'red' : 'green' }, text: getProperty($parent)"></div>
+```
 ***
