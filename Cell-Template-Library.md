@@ -12,7 +12,7 @@
 <input type="text" data-bind="attr:{ readonly : $parent.selected },value: $parent.entity[$data.field]"/>
 ```
 ***
-###Change row color based on other property###
+###Change cell color based on other property###
 ```html
 <div type="text" data-bind="style:{ 'background-color' : $parent.entity['hasError'] ? 'red' : 'green' }, text: getProperty($parent)"></div>
 ```
