@@ -62,6 +62,7 @@ Row templates work very similarly to cell templates. An example row template wou
 </div>
 ```
 Notes: 
+* You can also access $userViewModel from here and anywhere else you create a template to access your personal methods and observables.
 * The binding kgCell: $data {{column}} compiles your cellTemplates/cellFilters automatically. otherwise feel free to make the template however you want.
 * attr: { 'class' : 'col' + $index() } is required to properly align the cell in the row. If you decide not to foreach the columns to create cells, then you can simply assign the proper class like "col0" or "col3" (zero-based index).
 * css: { 'ui-widget-content': $grid.jqueryUITheme }" is not required unless you are using ThemeRoller
