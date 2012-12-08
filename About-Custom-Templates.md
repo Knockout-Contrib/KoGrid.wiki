@@ -25,7 +25,7 @@ An often needed cell template is one that allows editing values in place in the 
 <div data-bind="attr: { 'class': 'kgCellText colt' + $index()}, html: $data.getProperty($parent)"></div>
 
 <!-- Input Cell Template -->
-<input type="text" data-bind="attr: { 'class': 'kgCellText colt' + $index()}, value: $data.getProperty($parent)"/>
+<input type="text" data-bind="attr: { 'class': 'kgCellText colt' + $index()}, value: $parent.entity['myFieldName']"/>
 
 ```
 Note: "attr: { 'class': 'colt' + $index()}" is recommended for proper text alignment in the cell but is not required.
