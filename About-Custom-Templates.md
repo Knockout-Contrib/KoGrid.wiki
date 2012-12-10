@@ -31,17 +31,17 @@ An often needed cell template is one that allows editing values in place in the 
 
 Notes:
 
-* Notice how we did not use the getProperty convenience method? That is because getProperty only returns the value, processed through the cellFortmatter option, and not the observable property. If you need the observable property for two-way data binding you need to access your data-model directly through this syntax: $parent.entity['editableField']. 
-* "attr: { 'class': 'colt' + $index()}" is recommended for proper text alignment in the cell but is not required.
+* Notice how we did not use the getProperty convenience method? That is because getProperty only returns the value, processed through the cellFortmatter option, and not the observable property. If you need the observable property for two-way data binding you need to access your data-model directly through this syntax: `$parent.entity['editableField']`. 
+* `attr: { 'class': 'colt' + $index()}` is recommended for proper text alignment in the cell but is not required.
 
-Ok great, but what about the `kgCellText class? This kgCellText class will ensure that your cell text is aligned correctly and that it is formatted like the other cells (margin, padding, width, etc...) 
+Ok great, but what about the `kgCellText` class? This `kgCellText` class will ensure that your cell text is aligned correctly and that it is formatted like the other cells (margin, padding, width, etc...) 
 
 Once you have defined the custom cell template, you can add it to your `colDefs` like so:
 
 ```html
 colDefs: [{ field: 'firstName', displayName: 'First Name', cellTemplate: TemplateAsString }]
 ```
-Prior to 2.0 the cellTemplates required script element ids for cellTemplates. That is no longer necessary. You can just pass the template as a string to the column definition. this means you can get the string from anywhere: an ajax call to a partial html file, a document.getElementById().innerHTML or $('#MyTemplateID').html() call using some existing templates, etc...
+Prior to 2.0 the cellTemplates required script element ids for cellTemplates. That is no longer necessary. You can just pass the template as a string to the column definition. this means you can get the string from anywhere: an ajax call to a partial html file, a `document.getElementById().innerHTML` or `$('#MyTemplateID').html()` call using some existing templates, etc...
 
 ***
 ## Row Templates ##
@@ -66,9 +66,9 @@ Row templates work very similarly to cell templates. An example row template wou
 </div>
 ```
 Notes: 
-* You can also access $userViewModel from here and anywhere else you create a template to access your personal methods and observables.
-* The binding kgCell: $data {{column}} compiles your cellTemplates/cellFilters automatically. otherwise feel free to make the template however you want.
-* attr: { 'class' : 'col' + $index() } is required to properly align the cell in the row. If you decide not to foreach the columns to create cells, then you can simply assign the proper class like "col0" or "col3" (zero-based index).
-* css: { 'ui-widget-content': $grid.jqueryUITheme }" is not required unless you are using ThemeRoller
-* getProperty('ErrorMessage') if you're not sure, I just check to see if the field has a value that is not null or undefined to apply the class.
-* You can also specify partial html file URLs as templates. Such as: 'partials/myCellTemplate.html' 
+* You can also access `$userViewModel` from here and anywhere else you create a template to access your personal methods and observables.
+* The binding `kgCell: $data {{column}}` compiles your cellTemplates/cellFilters automatically. otherwise feel free to make the template however you want.
+* `attr: { 'class' : 'col' + $index() }` is required to properly align the cell in the row. If you decide not to foreach the columns to create cells, then you can simply assign the proper class like `col0` or `col3` (zero-based index).
+* `css: { 'ui-widget-content': $grid.jqueryUITheme }` is not required unless you are using ThemeRoller
+* `getProperty('ErrorMessage')` if you're not sure, I just check to see if the field has a value that is not null or undefined to apply the class.
+* You can also specify partial html file URLs as templates. Such as: `partials/myCellTemplate.html` 
