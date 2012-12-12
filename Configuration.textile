@@ -38,7 +38,7 @@ defaults = {
     sortInfo: undefined, // similar to filterInfo
     tabIndex: -1, // set the tab index of the grid. 
     useExternalSorting: false,
-    watchDataItems: false, // DANGER: setting this to true will aloow the grid to update individual elements as they change. In large datasets this adversely affects performance. It is disabled by default.
+    watchDataItems: false, // DANGER: setting this to true will allow the grid to update individual elements as they change. In large datasets this adversely affects performance. It is disabled by default.
     // Paging 
     enablePaging: false, // enables the paging feature
     pagingOptions: {
