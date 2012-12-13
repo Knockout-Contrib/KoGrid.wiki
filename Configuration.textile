@@ -8,7 +8,7 @@ defaults = {
     columnDefs: undefined, // defitions of columns as an array [], if not defines columns are auto-generated.
     columnWidth: 100,
     data: ko.observableArray([]), // the data you want to display
-    disableTextSelection: false, // disables text selection in the grid.
+    disableTextSelection: true, // disables text selection in the grid.
     displaySelectionCheckbox: true, // toggles whether row selection check boxes appear
     enableColumnResize: true, // enable or disable resizing of columns
     enableRowReordering: false, // enable row reordering.
