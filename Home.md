@@ -13,6 +13,7 @@ Check these out:
 * [Custom Cell Template Library](https://github.com/ericmbarnard/KoGrid/wiki/Cell-Template-Library)
 * [Custom Row Template Library](https://github.com/ericmbarnard/KoGrid/wiki/Row-Template-Library)
 * [Column Sorting and Filtering](https://github.com/ericmbarnard/KoGrid/wiki/Column-Sorting-and-Filtering)
+* [Plugins](https://github.com/ericmbarnard/KoGrid/wiki/Plugins)
 
 ***
 #### Need something more hands-on? ####
