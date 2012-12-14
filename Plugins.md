@@ -8,4 +8,4 @@ $.each(grid.config.plugins, function (i, p) {
         p.onGridInit(grid);
 });
 ```
-see [grid.js](https://github.com/ericmbarnard/KoGrid/blob/master/src/classes/grid.js) or [Plugins](https://github.com/ericmbarnard/KoGrid/wiki/Plugins) for more details
+see [grid.js](https://github.com/ericmbarnard/KoGrid/blob/master/src/classes/grid.js) or [Existing Plugins](https://github.com/ericmbarnard/KoGrid/tree/master/plugins) for more details
