@@ -1,7 +1,7 @@
 #Welcome to KoGrid!#
 
 #### Beginner? ####
-Try the [Getting Started](https://github.com/ericmbarnard/KoGrid/wiki/Getting-Started) Page
+Try the [Getting Started](https://github.com/Knockout-Contrib/KoGrid/wiki/Getting-Started) Page
 
 ***
 #### Looking for more? ####
