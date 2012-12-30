@@ -54,7 +54,7 @@ h2. Example @data-bind@ with multiple configuration options
 <pre><code>
 <div data-bind="koGrid: { data: myObsArray,
                            multiSelect: false,
-                           selectedItem: mySelectedObj,
+                           selectedItems: mySelectedObjs,
                            columnDefs: [ { field: 'firstName', displayName: 'First Name' }]"></div>
 </code>
 </pre>
