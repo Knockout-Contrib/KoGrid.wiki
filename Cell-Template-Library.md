@@ -12,6 +12,14 @@
 <input type="text" data-bind="attr:{ readonly : !$parent.selected() },value: $parent.entity[$data.field]"/>
 ```
 ***
+###Span when not selected, Editable when selected###
+```html
+<div>
+  <input type="text" data-bind="visible: $parent.selected(), value: $parent.entity[$data.field]" />
+  <span data-bind="visible: !$parent.selected(), text: $parent.entity[$data.field]"></span>
+</div>
+```
+***
 ###Change cell color based on other property###
 ```html
 <div type="text" data-bind="style:{ 'background-color' : $parent.entity['hasError'] ? 'red' : 'green' }, text: getProperty($parent)"></div>
