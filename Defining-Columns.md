@@ -4,7 +4,7 @@ A `columnDef` (short for ColumnDefinition) includes the following properties:
 
 * `field` (required): The property that the column should bind to
 * `displayName` (optional) : The name that the column header will display (defaults to `field` if not provided)
-* `cellTemplate` (optional) : The id of the `<script type="text/html">` tag that contains the cell template you want this column to use
+* `cellTemplate` (optional) : A literal string containing the template HTML you want to use
 * `cellClass` (optional) : The css class you would like to be applied to all data cells in that column
 * `cellFilter` (optional) : Function that takes the value of your data as the first argument and returns transformed data to display
 * `aggLabelFilter` (optional) : Same as the cellFilter but can be defined separately for aggregate row labels.
