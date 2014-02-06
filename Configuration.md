@@ -51,10 +51,9 @@ defaults = {
 ```
 
 <h2>Example @data-bind@ with multiple configuration options</h2>
-<pre><code>
+```html
 <div data-bind="koGrid: { data: myObsArray,
                            multiSelect: true,
                            selectedItems: mySelectedItems,
                            columnDefs: [ { field: 'firstName', displayName: 'First Name' }]"></div>
-</code>
-</pre>
+```
