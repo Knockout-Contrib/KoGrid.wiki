@@ -50,7 +50,7 @@ defaults = {
 }
 ```
 
-h2. Example @data-bind@ with multiple configuration options
+<h2>Example @data-bind@ with multiple configuration options</h2>
 <pre><code>
 <div data-bind="koGrid: { data: myObsArray,
                            multiSelect: true,
