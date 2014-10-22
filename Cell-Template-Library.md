@@ -25,3 +25,9 @@
 <div type="text" data-bind="style:{ 'background-color' : $parent.entity['hasError'] ? 'red' : 'green' }, text: getProperty($parent)"></div>
 ```
 ***
+
+###Editable checkbox###
+```html
+<input type="checkbox" data-bind="checked: $parent.entity[$data.field], attr:{'class': 'kgCellText colt' + $index)}"/>
+```
+***
