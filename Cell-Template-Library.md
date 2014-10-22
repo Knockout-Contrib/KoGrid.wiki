@@ -30,4 +30,6 @@
 ```html
 <input type="checkbox" data-bind="checked: $parent.entity[$data.field], attr:{'class': 'kgCellText colt' + $index)}"/>
 ```
+You have to set afterSelectionChange to true in the GridOptions, so the click propagates to the checkbox.
+
 ***
