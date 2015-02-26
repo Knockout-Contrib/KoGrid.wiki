@@ -33,10 +33,7 @@
 You have to set **afterSelectionChange** to **true** in the GridOptions, so the click propagates to the checkbox.
 
 ***
-
-***
 ###Date Format Cell Template###
-
 ```html
 <div data-bind="attr: { \'class\': \'kgCellText colt\' + $index()}, html: $.format.date($data.getProperty($parent), \'dd/MM/yyyy\')"/>
 ```
