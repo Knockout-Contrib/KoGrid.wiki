@@ -31,11 +31,18 @@
 <input type="checkbox" data-bind="checked: $parent.entity[$data.field], attr:{'class': 'kgCellText colt' + $index)}"/>
 ```
 You have to set **afterSelectionChange** to **true** in the GridOptions, so the click propagates to the checkbox.
-
 ***
+
 ###Date Format Cell Template###
 ```html
 <div data-bind="attr: { \'class\': \'kgCellText colt\' + $index()}, html: $.format.date($data.getProperty($parent), \'dd/MM/yyyy\')"/>
 ```
 You have to include the jQuery Date Format library [dateFormat](https://github.com/phstc/jquery-dateFormat).
+***
+
+###Date Format To Local Time Cell Template###
+```html
+<div data-bind="attr: { \'class\': \'kgCellText colt\' + $index()}, html: $.format.date(new Date($data.getProperty($parent)), \'dd/MM/yyyy hh:mm:ss a\')"/>
+```
+You have to include the jQuery Date Format library [dateFormat](https://github.com/phstc/jquery-dateFormat).  Notice also that we must first pass the date/time into Date(), otherwise the timezone is not calculated correctly.
 ***
