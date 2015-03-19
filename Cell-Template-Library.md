@@ -65,3 +65,10 @@ koComponent
 *Note: the __viewModel__ and __template__ are used by KnockoutJS to actually define the component.*
 
 By manipulating properties and functions of the "modelObject", you can interact with the contents of the component, and therefore the cell. Having the properties bound will, of course, also allow user changes to be propagated back and acted upon. The properties displayed are for example only to show how to access them in the template; you are free to use whatever property names you wish.
+
+```js
+gridOptions.data = { field1: new koComponent('fresh'), field2: new koComponent('example') };
+gridOptions.columnDefs = [{ field: field1, displayName: 'Field 1' }, { field: field2, displayName: 'Field 2' }];
+```
+
+Since each "koComponent" object has a property called "modelObject", and each "modelObject" object has the same properties for display, you can swap out any compatible KnockoutJS component that supports that structure and koGrid will utilize it automatically.
