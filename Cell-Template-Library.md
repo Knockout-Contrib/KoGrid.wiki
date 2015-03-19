@@ -46,3 +46,22 @@ You have to include the jQuery Date Format library [dateFormat](https://github.c
 ```
 You have to include the jQuery Date Format library [dateFormat](https://github.com/phstc/jquery-dateFormat).  Notice also that we must first pass the date/time into Date(), otherwise the timezone is not calculated correctly (example date: "2015-02-13T23:00:53Z").
 ***
+
+###Utilize a KnockoutJS component as Cell Content###
+KnockoutJS components are a very useful and versatile way of encapsulating, packaging, and distributing code for user controls that can support complex behaviors. More information on components can be found in [the KnockoutJS documentation on components](http://knockoutjs.com/documentation/component-overview.html).
+```html
+<div data-bind="attr: { 'class': 'kgCellText colt' + $index() + ' ' + $parent.entity['modelObject'].boundCssProperty}, component: { name: $parent.entity['modelObject'].boundNameProperty, params: { objModel: $parent.entity['modelObject']}} "></div>
+```
+This assumes you have registered KnockoutJS components and that they all have the following structure:
+```html
+koComponent
+    modelObject - the model object to allow manipulation of the component when it is instantiated.
+        boundNameProperty - the registered KnockoutJS name of the component.
+        boundCssProperty - a ko.observable() or ko.computed() that returns a string of valid CSS class(es).
+    viewModel - the view model of the component
+    template - the HTML template of the component used by KnockoutJS.
+```
+
+*Note: the __viewModel__ and __template__ are used by KnockoutJS to actually define the component.*
+
+By manipulating properties and functions of the "modelObject", you can interact with the contents of the component, and therefore the cell. Having the properties bound will, of course, also allow user changes to be propagated back and acted upon. The properties displayed are for example only to show how to access them in the template; you are free to use whatever property names you wish.
