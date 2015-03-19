@@ -50,7 +50,7 @@ You have to include the jQuery Date Format library [dateFormat](https://github.c
 ###Utilize a KnockoutJS component as Cell Content###
 KnockoutJS components are a very useful and versatile way of encapsulating, packaging, and distributing code for user controls that can support complex behaviors. More information on components can be found in [the KnockoutJS documentation on components](http://knockoutjs.com/documentation/component-overview.html).
 ```html
-<div data-bind="attr: { 'class': 'kgCellText colt' + $index() + ' ' + $parent.entity['modelObject'].boundCssProperty}, component: { name: $parent.entity['modelObject'].boundNameProperty, params: { objModel: $parent.entity['modelObject']}} "></div>
+<div data-bind=\"attr: { 'class': 'kgCellText colt' + $index() + ' ' + $parent.entity[$data.field].boundCssProperty }, component: { name: $parent.entity[$data.field].boundNameProperty, params: { objModel: $parent.entity[$data.field]}} \"></div>
 ```
 This assumes you have registered KnockoutJS components and that they all have the following structure:
 ```html
@@ -64,11 +64,13 @@ koComponent
 
 *Note: the __viewModel__ and __template__ are used by KnockoutJS to actually define the component.*
 
-By manipulating properties and functions of the "modelObject", you can interact with the contents of the component, and therefore the cell. Having the properties bound will, of course, also allow user changes to be propagated back and acted upon. The properties displayed are for example only to show how to access them in the template; you are free to use whatever property names you wish.
+By manipulating properties and functions of the "model" object, you can interact with the contents of the component, and therefore the cell. Having the properties bound will, of course, also allow user changes to be propagated back and acted upon. The properties displayed are for example only to show how to access them in the template; you are free to use whatever property names you wish. And of course, the component can have whatever other properties or functions necessary to display data for its cell.
 
 ```js
 gridOptions.data = { field1: new koComponent('fresh'), field2: new koComponent('example') };
 gridOptions.columnDefs = [{ field: field1, displayName: 'Field 1' }, { field: field2, displayName: 'Field 2' }];
 ```
 
-Since each "koComponent" object has a property called "modelObject", and each "modelObject" object has the same properties for display, you can swap out any compatible KnockoutJS component that supports that structure and koGrid will utilize it automatically.
+Since each "koComponent" model object has the properties for "boundNameProperty" and "boundCssProperty", you can swap out any compatible KnockoutJS component that supports this structure and koGrid will utilize it automatically.
+
+An example can be found at [sjFiddle](http://jsfiddle.net/will_russell_datavoke/mj1j4js9/).
