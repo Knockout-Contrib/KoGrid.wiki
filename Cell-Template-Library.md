@@ -73,4 +73,4 @@ gridOptions.columnDefs = [{ field: field1, displayName: 'Field 1' }, { field: fi
 
 Since each "koComponent" model object has the properties for "boundNameProperty" and "boundCssProperty", you can swap out any compatible KnockoutJS component that supports this structure and koGrid will utilize it automatically.
 
-An example can be found at [sjFiddle](http://jsfiddle.net/will_russell_datavoke/mj1j4js9/).
+An example can be found at [sjFiddle](https://jsfiddle.net/will_russell_datavoke/mj1j4js9/).
