@@ -47,6 +47,13 @@ You have to include the jQuery Date Format library [dateFormat](https://github.c
 You have to include the jQuery Date Format library [dateFormat](https://github.com/phstc/jquery-dateFormat).  Notice also that we must first pass the date/time into Date(), otherwise the timezone is not calculated correctly (example date: "2015-02-13T23:00:53Z").
 ***
 
+###Hover Text Cell Template###
+```html
+<div class="kgCellText" data-bind="html: $parent.entity[$data.field], attr: { title: $parent.entity.PriceDescription }"></div>
+```
+So, in this example I actually have the cell bound to the property 'Price', but I want to display a description when you mouse-over the price.  Here I map the "title" attribute to the other property in my object called 'PriceDescription'.  I do not have a row within the koGrid mapped to the 'PriceDescription' property, it is only used for this tooltip.  You can see how you can access other properties within your object.
+***
+
 ###Utilize a KnockoutJS component as Cell Content###
 KnockoutJS components are a very useful and versatile way of encapsulating, packaging, and distributing code for user controls that can support complex behaviors. More information on components can be found in [the KnockoutJS documentation on components](http://knockoutjs.com/documentation/component-overview.html).
 ```html
