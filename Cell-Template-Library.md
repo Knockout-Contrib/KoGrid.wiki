@@ -54,7 +54,7 @@ You have to include the jQuery Date Format library [dateFormat](https://github.c
 So, in this example I actually have the cell bound to the property 'Price', but I want to display a description when you mouse-over the price.  Here I map the "title" attribute to the other property in my object called 'PriceDescription'.  I do not have a row within the koGrid mapped to the 'PriceDescription' property, it is only used for this tooltip.  You can see how you can access other properties within your object.
 ***
 
-###Formatted tex with editable input and event binding###
+###Formatted text with editable input and event binding###
 ```html
 <div><input type="text" data-bind="visible: $parent.selected(), value: $parent.entity[$data.field], event: { blur: function() { $parent.$userViewModel.saveCalcItem($parent.entity, \'price\') } }" /><div class="kgCellText" data-bind="visible: !$parent.selected(), html: \'$ \'+$parent.entity[$data.field]"></div></div>
 ```
