@@ -57,9 +57,9 @@ Here you can see how you can access other properties within your mapping.
 
 ###Formatted text with editable input and event binding###
 ```html
-<div><input type="text" data-bind="visible: $parent.selected(), value: $parent.entity[$data.field], event: { blur: function() { $parent.$userViewModel.saveCalcItem($parent.entity, \'price\') } }" /><div class="kgCellText" data-bind="visible: !$parent.selected(), html: \'$ \'+$parent.entity[$data.field]"></div></div>
+<div><input type="text" data-bind="visible: $parent.selected(), value: $parent.entity[$data.field].toFixed(2), event: { blur: function() { $parent.$userViewModel.saveCalcItem($parent.entity, \'price\') } }" /><div class="kgCellText" data-bind="visible: !$parent.selected(), html: \'$ \'+$parent.entity[$data.field].toFixed(2)"></div></div>
 ```
-This example has a little bit of everything, it contains a '$ ' before all prices in this particular column when not in edit mode.  When you are in edit mode (row has focus) then it provides an event mapping for the onblur event to call a function and recalculate the other columns based on my change.  
+This example has a little bit of everything, it contains a '$ ' before all prices in this particular column when not in edit mode.  Force all $ amounts to be with 2 decimal places.  When you are in edit mode (row has focus) then it provides an event mapping for the onblur event to call a function and recalculate the other columns based on my change.  
 In this example you can see how to format html in a div; control visibility based on if the row is selected; call a function within a binding; pass parameters to a function in a binding.
 ***
 
